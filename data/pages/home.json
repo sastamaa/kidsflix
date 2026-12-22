@@ -1,0 +1,27 @@
+{
+   "type": "pages",
+   "headline": "KidsFlix",
+   "pages": [
+      {
+         "headline": "Featured",
+         "items": [
+            {
+               "type": "default",
+               "layout": "0,0,6,3",
+               "color": "msx-glass",
+               "headline": "Movies",
+               "text": "Фільми без зайвих затримок",
+               "action": "content:https://sastamaa.github.io/kidsflix/data/pages/movies.json"
+            },
+            {
+               "type": "default",
+               "layout": "6,0,6,3",
+               "color": "msx-glass",
+               "headline": "Kids",
+               "text": "Мультики та дитячі серіали",
+               "action": "content:https://sastamaa.github.io/kidsflix/data/pages/kids.json"
+            }
+         ]
+      }
+   ]
+}
