@@ -10,8 +10,7 @@
                "layout": "0,0,6,3",
                "color": "msx-glass",
                "headline": "Movies",
-               "text": "Фільми без зайвих затримок",
-               "image": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+               "image": "https://image.tmdb.org/t/p/w780/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
                "imageFiller": "cover",
                "action": "content:https://sastamaa.github.io/kidsflix/data/pages/movies.json"
             },
@@ -20,7 +19,6 @@
                "layout": "6,0,6,3",
                "color": "msx-glass",
                "headline": "Kids",
-               "text": "Мультики та дитячі серіали",
                "image": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
                "imageFiller": "cover",
                "action": "content:https://sastamaa.github.io/kidsflix/data/pages/kids.json"
