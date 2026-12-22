@@ -23,7 +23,7 @@
          "titleFooter": "2026",
          "image": "https://image.tmdb.org/t/p/w500/eMrEK1ZVvmeHoQdLsxUwntPAACj.jpg",
          "playerLabel": "YouTube тест",
-         "action": "video:plugin:http://msx.benzac.de/plugins/youtube.html?id=afCcVYNWPXw""
+         "action": "video:plugin:http://msx.benzac.de/plugins/youtube.html?id=afCcVYNWPXw"
       },
       {
          "title": "CoverAPI (перевірити на ТБ)",
