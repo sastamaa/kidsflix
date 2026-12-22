@@ -1,0 +1,5 @@
+{
+   "name": "KidsFlix",
+   "version": "2.0.0",
+   "parameter": "menu:https://sastamaa.github.io/kidsflix/data/menu.json"
+}
