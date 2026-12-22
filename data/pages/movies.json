@@ -1,0 +1,22 @@
+{
+   "type": "list",
+   "headline": "Movies",
+   "template": {
+      "type": "separate",
+      "layout": "0,0,2,4",
+      "color": "msx-glass",
+      "icon": "msx-white-soft:movie",
+      "iconSize": "medium",
+      "title": "Title",
+      "titleFooter": "Year"
+   },
+   "items": [
+      {
+         "title": "Тестовий фільм",
+         "titleFooter": "2026",
+         "image": "https://image.tmdb.org/t/p/w500/eMrEK1ZVvmeHoQdLsxUwntPAACj.jpg",
+         "playerLabel": "Тестовий фільм",
+         "action": "video:https://sw.nuyhtiukmijvcjuhb.site/hls_sec/2015/tt16995302.mp4/master.m3u8"
+      }
+   ]
+}
