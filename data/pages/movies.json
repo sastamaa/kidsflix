@@ -17,6 +17,19 @@
          "image": "https://image.tmdb.org/t/p/w500/eMrEK1ZVvmeHoQdLsxUwntPAACj.jpg",
          "playerLabel": "Тестовий фільм",
          "action": "video:https://sw.nuyhtiukmijvcjuhb.site/hls_sec/2015/tt16995302.mp4/master.m3u8"
+      },
+      {
+         "title": "YouTube тест",
+         "titleFooter": "2026",
+         "image": "https://image.tmdb.org/t/p/w500/eMrEK1ZVvmeHoQdLsxUwntPAACj.jpg",
+         "playerLabel": "YouTube тест",
+         "action": "youtube:afCcVYNWPXw"
+      },
+      {
+         "title": "CoverAPI (перевірити на ТБ)",
+         "titleFooter": "Embed",
+         "image": "https://image.tmdb.org/t/p/w500/eMrEK1ZVvmeHoQdLsxUwntPAACj.jpg",
+         "action": "link:https://coverapi.store/embed/tt16995302/"
       }
    ]
 }
