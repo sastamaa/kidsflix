@@ -1,0 +1,32 @@
+{
+   "headline": "KidsFlix",
+   "style": "overlay",
+   "transparent": 2,
+   "background": "https://msx.benzac.de/media/wallpaper1.jpg",
+   "menu": [
+      {
+         "icon": "home",
+         "label": "Home",
+         "data": "https://sastamaa.github.io/kidsflix/data/pages/home.json"
+      },
+      {
+         "type": "separator",
+         "label": "Category"
+      },
+      {
+         "icon": "movie",
+         "label": "Movies",
+         "data": "https://sastamaa.github.io/kidsflix/data/pages/movies.json"
+      },
+      {
+         "icon": "subscriptions",
+         "label": "Series",
+         "data": "https://sastamaa.github.io/kidsflix/data/pages/series.json"
+      },
+      {
+         "icon": "sentiment-satisfied-alt",
+         "label": "Kids",
+         "data": "https://sastamaa.github.io/kidsflix/data/pages/kids.json"
+      }
+   ]
+}
